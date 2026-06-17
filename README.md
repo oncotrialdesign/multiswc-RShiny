@@ -1,6 +1,11 @@
-# multiswc-RShiny
-Multi-Regime Marginal Structural Cox Model for Multi-Way Treatment Switching in Oncology Clinical Trials with Survival Endpoints
+# Multi-Regime Marginal Structural Cox Model
+Multi-Regime Marginal Structural Cox Model for Multi-Way Treatment Switching
 
-#Install the R package
+# Reference 
+Chen et al (2026). Multi-Regime Marginal Structural Cox Model for Multi-Way Treatment Switching in Oncology Clinical Trials with Survival Endpoints
 
-install.packages("multiswc")
+# Install the R package ```multiswc```
+
+```install.packages("multiswc")```
+
+```help(package = "multiswc")```
